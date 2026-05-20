@@ -15,7 +15,7 @@ googleapis-common-protos==1.63.0
 grpcio==1.62.1
 grpcio-status==1.62.1
 httplib2==0.22.0
-idna==3.7
+idna==3.15
 itsdangerous @ file:///tmp/build/80754af9/itsdangerous_1621432558163/work
 Jinja2 @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/jinja2_1707426091452/work
 MarkupSafe @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/markupsafe_1707425732791/work
